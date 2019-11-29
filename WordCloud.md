@@ -11,15 +11,14 @@
 * We can define the image width and height along with the stopwords listed to the model.
 * Stop words used are co, https, hey, hello and school which clearly does not segregate the tweets to be positive or negative tweets and it not the most import features as well.
 * Major words for tweets to be positive are Football, Golf, King, High, Madrid
-* Major Words for tweets to be negative are United, Hockey, quit, pleastville, cards
-* We also fit the data using the random forest classifier which has an attribute called feature_importances_. This model fetches the importance of the each word which is a score.
+* Major Words for tweets to be negative are United, Hockey, quit, Pleasantville, cards
+* We also fit the data using the random forest classifier which has an attribute called feature_importances_. This model fetches the importance of each word which is a score.
 * By using this we can see the most important features and least important features for this model.
 * Important features are football, rt, good, live, win
 * Least important features are aa, aarod, aahmad, aalac, accept  
 
-
-
- 
 ![](https://github.com/neerajpadarthi/Big-Data-Programming_Project/blob/master/Documentation/1.png)
-![](https://github.com/neerajpadarthi/Big-Data-Programming_Project/blob/master/Documentation/1.png)
-![](https://github.com/neerajpadarthi/Big-Data-Programming_Project/blob/master/Documentation/1.png)
+![](https://github.com/neerajpadarthi/Big-Data-Programming_Project/blob/master/Documentation/2.png)
+![](https://github.com/neerajpadarthi/Big-Data-Programming_Project/blob/master/Documentation/3.png)
+![](https://github.com/neerajpadarthi/Big-Data-Programming_Project/blob/master/Documentation/4.png)
+![](https://github.com/neerajpadarthi/Big-Data-Programming_Project/blob/master/Documentation/5.png)
